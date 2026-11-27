@@ -224,29 +224,47 @@
 # fisheye8k-YOLOv5n
 #python3 train.py --data ./data/fisheye8k/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights ./best_yolov5n_fisheye8k.pt --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
 
-# HPD2_Modified
-#python3 train.py --data ./data/hpd2_modified_obb/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights runs/train/exp/weights/best.pt --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
-#python3 train.py --data ./data/hpd2_modified_obb/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights '' --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
-#python3 train.py --data ./data/hpd2_modified_obb/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights runs/train/exp/weights/best.pt  --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
-#python3 train.py --data ./data/hpd2_modified_obb/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights ''  --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
-
-# PMOF+CEPDOF
-#python3 train.py --data ./data/PMOF+CEPDOF_416/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights runs/yolov3-tiny_float_pmof+cepdof/exp/weights/best.pt --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
-#python3 train.py --data ./data/PMOF+CEPDOF_416/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights '' --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 
-#python3 train.py --data ./data/PMOF+CEPDOF_416/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights ''  --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
-#python3 train.py --data ./data/PMOF+CEPDOF_416/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights runs/yolov5n_float_pmof+cepdof/exp/weights/best.pt  --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
-
 # Loaf
 #python3 train.py --data ./data/loaf/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights runs/yolov3-tiny_float_loaf/exp/weights/best.pt --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
 #python3 train.py --data ./data/loaf/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights '' --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 
 #python3 train.py --data ./data/loaf/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights ''  --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
 #python3 train.py --data ./data/loaf/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights runs/yolov5n_float_loaf/exp/weights/best.pt  --batch-size 32 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
 
+# HPD2_Modified
+#python3 train.py --data ./data/hpd2_modified_obb/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights runs/train/exp/weights/best.pt --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+#python3 train.py --data ./data/hpd2_modified_obb/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights '' --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+#python3 train.py --data ./data/hpd2_modified_obb/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights runs/train/exp/weights/best.pt  --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+#python3 train.py --data ./data/hpd2_modified_obb/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights ''  --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+
+# PMOF
+#python3 train.py --data ./data/PMOF_416/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights runs/yolov3-tiny_float_pmof/exp/weights/best.pt --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+#python3 train.py --data ./data/PMOF_416/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights '' --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 
+#python3 train.py --data ./data/PMOF_416/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights ''  --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+#python3 train.py --data ./data/PMOF_416/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights runs/yolov5n_float_pmof/exp/weights/best.pt  --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+
+# PMOF - Augmentation
+#python3 train.py --data ./data/PMOF_aug_416/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights runs/yolov3-tiny_float_pmof_aug/exp/weights/best.pt --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+#python3 train.py --data ./data/PMOF_aug_416/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights '' --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 
+#python3 train.py --data ./data/PMOF_aug_416/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights ''  --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+#python3 train.py --data ./data/PMOF_aug_416/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights runs/yolov5n_float_pmof_aug/exp/weights/best.pt  --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+
+# PMOF+CEPDOF
+#python3 train.py --data ./data/PMOF+CEPDOF_416/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights runs/yolov3-tiny_float_pmof+cepdof/exp/weights/best.pt --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+#python3 train.py --data ./data/PMOF+CEPDOF_416/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights '' --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 
+#python3 train.py --data ./data/PMOF+CEPDOF_416/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights ''  --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+#python3 train.py --data ./data/PMOF+CEPDOF_416/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights runs/yolov5n_float_pmof+cepdof/exp/weights/best.pt  --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+
+# PMOF+CEPDOF - Augmentation
+#python3 train.py --data ./data/PMOF+CEPDOF_aug_416/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights runs/yolov3-tiny_float_pmof+cepdof_aug/exp/weights/best.pt --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+#python3 train.py --data ./data/PMOF+CEPDOF_aug_416/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights '' --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 
+#python3 train.py --data ./data/PMOF+CEPDOF_aug_416/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights ''  --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+#python3 train.py --data ./data/PMOF+CEPDOF_aug_416/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights runs/yolov5n_float_pmof+cepdof_aug/exp/weights/best.pt  --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+
 # PMOF+CEPDOF, HABOF
-#python3 train.py --data ./data/PMOF+CEPDOF+withHABOF/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights runs/yolov3-tiny_float_pmof+cepdof+habof/exp/weights/best.pt --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
-#python3 train.py --data ./data/PMOF+CEPDOF+withHABOF/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights '' --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 
-#python3 train.py --data ./data/PMOF+CEPDOF+withHABOF/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights ''  --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
-#python3 train.py --data ./data/PMOF+CEPDOF+withHABOF/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights runs/yolov5n_float_pmof+cepdof+habof/exp/weights/best.pt  --batch-size 32 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+#python3 train.py --data ./data/PMOF+CEPDOF+withHABOF/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights runs/yolov3-tiny_float_pmof+cepdof+habof/exp/weights/best.pt --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+#python3 train.py --data ./data/PMOF+CEPDOF+withHABOF/data.yaml --cfg models/hub/v3tiny/conv/exp/yolov3n-tiny-obb-quant-4w4a.yaml --weights '' --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 
+#python3 train.py --data ./data/PMOF+CEPDOF+withHABOF/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights ''  --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
+#python3 train.py --data ./data/PMOF+CEPDOF+withHABOF/data.yaml --cfg models/hub/v5/conv/exp/yolov5n-obb-quant-4w4a.yaml --weights runs/yolov5n_float_pmof+cepdof+habof/exp/weights/best.pt  --batch-size 32 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
 
 
 #########################################################
@@ -275,13 +293,25 @@
 #python3 train.py --data ./data/hpd2_modified_obb/data.yaml --cfg models/hub/v3tiny/conv/fp_model/yolov3n-tiny-obb.yaml --weights '' --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
 #python3 train.py --data ./data/hpd2_modified_obb/data.yaml --cfg models/hub/v5/conv/fp_model/no-skip/yolov5n-obb.yaml --weights '' --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416
 
-# PMOF+CEPDOF
-#python3 train.py --data ./data/PMOF+CEPDOF_416/data.yaml --cfg models/hub/v3tiny/conv/fp_model/yolov3n-tiny-obb.yaml --weights '' --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 --project runs/yolov3-tiny_float_pmof+cepdof
-#python3 train.py --data ./data/PMOF+CEPDOF_416/data.yaml --cfg models/hub/v5/conv/fp_model/no-skip/yolov5n-obb.yaml --weights '' --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 --project runs/yolov5n_float_pmof+cepdof
-
 # LOAF
 #python3 train.py --data ./data/loaf/data.yaml --cfg models/hub/v3tiny/conv/fp_model/yolov3n-tiny-obb.yaml --weights '' --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 --project runs/yolov3-tiny_float_loaf
 #python3 train.py --data ./data/loaf/data.yaml --cfg models/hub/v5/conv/fp_model/no-skip/yolov5n-obb.yaml --weights '' --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 --project runs/yolov5n_float_loaf
+
+# PMOF
+#python3 train.py --data ./data/PMOF_416/data.yaml --cfg models/hub/v3tiny/conv/fp_model/yolov3n-tiny-obb.yaml --weights '' --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 --project runs/yolov3-tiny_float_pmof
+#python3 train.py --data ./data/PMOF_416/data.yaml --cfg models/hub/v5/conv/fp_model/no-skip/yolov5n-obb.yaml --weights '' --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 --project runs/yolov5n_float_pmof
+
+# PMOF - Augmentation
+#python3 train.py --data ./data/PMOF_aug_416/data.yaml --cfg models/hub/v3tiny/conv/fp_model/yolov3n-tiny-obb.yaml --weights '' --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 --project runs/yolov3-tiny_float_pmof_aug
+#python3 train.py --data ./data/PMOF_aug_416/data.yaml --cfg models/hub/v5/conv/fp_model/no-skip/yolov5n-obb.yaml --weights '' --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 --project runs/yolov5n_float_pmof_aug
+
+# PMOF+CEPDOF
+#python3 train.py --data ./data/PMOF+CEPDOF_416/data.yaml --cfg models/hub/v3tiny/conv/fp_model/yolov3n-tiny-obb.yaml --weights '' --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 --project runs/yolov3-tiny_float_pmof+cepdof
+#python3 train.py --data ./data/PMOF+CEPDOF_416/data.yaml --cfg models/hub/v5/conv/fp_model/no-skip/yolov5n-obb.yaml --weights '' --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 --project runs/yolov5n_float_pmof+cepdof
+
+# PMOF+CEPDOF - Augmentation
+#python3 train.py --data ./data/PMOF+CEPDOF_aug_416/data.yaml --cfg models/hub/v3tiny/conv/fp_model/yolov3n-tiny-obb.yaml --weights '' --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 --project runs/yolov3-tiny_float_pmof+cepdof_aug
+#python3 train.py --data ./data/PMOF+CEPDOF_aug_416/data.yaml --cfg models/hub/v5/conv/fp_model/no-skip/yolov5n-obb.yaml --weights '' --batch-size 64 --epochs 300 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 --project runs/yolov5n_float_pmof+cepdof_aug
 
 # PMOF+CEPDOF, HABOF
 #python3 train.py --data ./data/PMOF+CEPDOF+withHABOF/data.yaml --cfg models/hub/v3tiny/conv/fp_model/yolov3n-tiny-obb.yaml --weights '' --batch-size 64 --epochs 900 --hyp data/hyps/hyp.scratch.yaml --imgsz 416 --project runs/yolov3-tiny_float_pmof+cepdof+habof

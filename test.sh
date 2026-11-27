@@ -15,5 +15,5 @@
 
 #python3 val.py --data data/PMOF+CEPDOF+withHABOF/data.yaml --weights runs/yolov5n_float_pmof+cepdof+habof/exp/weights/best.pt --imgsz 416 --task test
 #python3 val.py --data data/PMOF+CEPDOF+withHABOF/data.yaml --weights runs/yolov3-tiny_float_pmof+cepdof+habof/exp/weights/best.pt --imgsz 416 --task test
-python3 val.py --data data/PMOF+CEPDOF+withHABOF/data.yaml --weights runs/train/exp2/weights/best.pt --imgsz 416 --task test
+#python3 val.py --data data/PMOF+CEPDOF+withHABOF/data.yaml --weights runs/train/exp2/weights/best.pt --imgsz 416 --task test
 
