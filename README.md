@@ -93,7 +93,7 @@ The repository includes various quantized YOLO models optimized for FPGA deploym
 
 ## FINN Integration
 
-This project is designed to work seamlessly with [FINN](https://github.com/Xilinx/finn), Xilinx's framework for building neural networks on FPGAs. The exported models can be further optimized and synthesized for FPGA deployment using FINN's compilation flow.
+This project is designed to work seamlessly with [FINN+]([https://github.com/Xilinx/finn](https://github.com/surajkarki66/finn-plus)), Xilinx's framework for building neural networks on FPGAs. The exported models can be further optimized and synthesized for FPGA deployment using FINN's compilation flow.
 
 ## Acknowledgments
 
